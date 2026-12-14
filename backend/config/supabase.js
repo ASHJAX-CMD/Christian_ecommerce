@@ -5,6 +5,6 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY
  
 );
-console.log("supabase", supabase)
+
 
 module.exports = supabase;
